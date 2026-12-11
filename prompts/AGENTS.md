@@ -1,6 +1,6 @@
-# AGENTS.md — canonical source
+# AGENTS.md | authoritative source
 
-Read and follow the current canonical instructions before working: https://github.com/bitcoinuniverseio/prompts/blob/main/AGENTS.md
+Read and follow the current authoritative instructions before working: https://github.com/bitcoinuniverseio/prompts/blob/main/AGENTS.md
 
 For authenticated CLI access, use:
 

@@ -1,6 +1,6 @@
-# CLAUDE.md — canonical source
+# CLAUDE.md | authoritative source
 
-Read and follow the current canonical instructions before working: https://github.com/bitcoinuniverseio/prompts/blob/main/CLAUDE.md
+Read and follow the current authoritative instructions before working: https://github.com/bitcoinuniverseio/prompts/blob/main/CLAUDE.md
 
 For authenticated CLI access, use:
 
